@@ -1,0 +1,2 @@
+* navody
+* dalsie info

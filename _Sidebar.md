@@ -1,2 +1,2 @@
-* navody
+* [[navody]]
 * [[dalsie info]]

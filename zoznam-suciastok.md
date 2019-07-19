@@ -1,3 +1,8 @@
+# Schema
+
+![](https://github.com/Robotics-DAI-FMFI-UK/mokrarosa/blob/master/mokrarosa0-1_bb.png)
+![](https://github.com/Robotics-DAI-FMFI-UK/mokrarosa/blob/master/mokrarosa0-1_schem.png)
+
 # Zoznam sucastok
 1. 1 ks Arduino Nano Strong
 1. 1 ks hc-05 Blue Tooth
@@ -17,8 +22,3 @@
 1. 1 ks mpu-6050
 1. 2ks resistor 1k
 1. 1 ks ultrazvuk
-
-# Schema
-
-![](https://github.com/Robotics-DAI-FMFI-UK/mokrarosa/blob/master/mokrarosa0-1_schem.png)
-![](https://github.com/Robotics-DAI-FMFI-UK/mokrarosa/blob/master/mokrarosa0-1_bb.png)

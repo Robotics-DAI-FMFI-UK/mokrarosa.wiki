@@ -1,3 +1,3 @@
-* [[zoznam suciastok]]
+* [[schema | zoznam suciastok]]
 * [[navody]]
 * [[dalsie info]]

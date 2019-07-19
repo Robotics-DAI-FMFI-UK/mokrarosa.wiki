@@ -23,3 +23,4 @@ DFPlayer MINI wiring:
 ![](https://playground.arduino.cc/uploads/Main/mpu-6050/index.jpg)
 
 # [Premenovanie BlueTooth HC-05](https://forum.chumbaka.asia/blog/2018/03/23/renaming-hc-05/)
+![](https://www.deltakit.net/wp-content/uploads/2017/06/hc-05_compressed.jpg)

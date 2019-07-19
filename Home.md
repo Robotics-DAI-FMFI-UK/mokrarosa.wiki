@@ -2,7 +2,7 @@
 
 ## Informacie o projekte mokrarosa
 
-Mo(dularny)Kra(hulsky)Ro(bot)SA(rduinom) vznikal spolocnym usilim ucastnikov Letneho Sustredenia Talentovanej Mladeze v Krahuliach v juli 2019.
+**Mo**(dularny) **Kra**(hulsky) **Ro**(bot) **S A**(rduinom) vznikal spolocnym usilim ucastnikov Letneho Sustredenia Talentovanej Mladeze v Krahuliach v juli 2019.
 
 * [zoznam suciastok a schema](https://github.com/Robotics-DAI-FMFI-UK/mokrarosa/wiki/zoznam-suciastok)
 * [navody](https://github.com/Robotics-DAI-FMFI-UK/mokrarosa/wiki/navody)

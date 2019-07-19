@@ -20,4 +20,5 @@
 
 # Schema
 
-![](https://github.com/Robotics-DAI-FMFI-UK/mokrarosa/blob/master/mokrarosa0-1_schem.svg)
+![](https://github.com/Robotics-DAI-FMFI-UK/mokrarosa/blob/master/mokrarosa0-1_schem.png)
+![](https://github.com/Robotics-DAI-FMFI-UK/mokrarosa/blob/master/mokrarosa0-1_bb.png)

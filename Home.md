@@ -6,6 +6,7 @@
 
 * [schema a zoznam suciastok](https://github.com/Robotics-DAI-FMFI-UK/mokrarosa/wiki/zoznam-suciastok)
 * [navody](https://github.com/Robotics-DAI-FMFI-UK/mokrarosa/wiki/navody)
+* [stl na tinkercad](https://www.tinkercad.com/search?q=mokrarosa)
 * [Fotky](https://photos.app.goo.gl/Ko4AQCDGgJj11WGB8)
 
 

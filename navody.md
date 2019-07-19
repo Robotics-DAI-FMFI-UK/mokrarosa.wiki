@@ -14,4 +14,4 @@
 # [MPU-6050 Accelerometer + Gyro](https://playground.arduino.cc/Main/MPU-6050/)
 ![](https://playground.arduino.cc/uploads/Main/mpu-6050/index.jpg)
 
-
+# [Premenovanie BlueTooth HC-05](https://forum.chumbaka.asia/blog/2018/03/23/renaming-hc-05/)

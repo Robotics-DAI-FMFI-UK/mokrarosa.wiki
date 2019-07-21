@@ -8,7 +8,7 @@
 ## [DFPlayer_Mini_SKU_DFR0299](https://wiki.dfrobot.com/DFPlayer_Mini_SKU_DFR0299)
 ![Pin map](https://raw.githubusercontent.com/DFRobot/DFRobotMediaWikiImage/master/Image/miniplayer_pin_map.png)
 
-DFPlayer MINI wiring: 
+DFPlayer MINI wiring (wiev from SD card holder): 
 * GND - G
 * GND - G
 * VCC - V

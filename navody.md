@@ -28,14 +28,14 @@ DFPlayer MINI wiring (wiev from SD card holder):
 arduino app https://play.google.com/store/apps/details?id=com.giumig.apps.bluetoothserialmonitor&gl=SK
 
 nastavenie aplikaciae pre pavuk ver 6:
- <           4
- ^           1
- >           3
- v           2
- select      0
- start       9
- stvorec     6
- trojuholnik 7
- x           5
+  <           4
+  ^           1
+  >           3
+  v           2
+  select      0
+  start       9
+  stvorec     6
+  trojuholnik 7
+  x           5
 
 

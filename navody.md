@@ -37,5 +37,6 @@ nastavenie aplikaciae pre pavuk ver 6:
 *  stvorec     6
 *  trojuholnik 7
 *  x           5
+*  o           t
 
 
